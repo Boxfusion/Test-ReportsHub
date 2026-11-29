@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T02:26:41.766Z",
+  "generated": "2026-11-29T02:30:04.835Z",
   "projects": [
     {
       "name": "Approvals",
@@ -11,13 +11,13 @@
       "health": "failing",
       "summary": {
         "totalPlans": 33,
-        "totalRuns": 2918,
-        "last7Runs": 210,
+        "totalRuns": 2953,
+        "last7Runs": 245,
         "last7Pass": 0,
         "last7PassPct": 0,
         "failingFlows": 35,
         "lastRun": {
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "result": "FAILED",
           "plan": "test-plans/Memo/_adhoc-craig-myitems-retract.md"
         }
@@ -34,13 +34,13 @@
       "health": "failing",
       "summary": {
         "totalPlans": 1,
-        "totalRuns": 91,
-        "last7Runs": 6,
+        "totalRuns": 92,
+        "last7Runs": 7,
         "last7Pass": 0,
         "last7PassPct": 0,
         "failingFlows": 1,
         "lastRun": {
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "result": "FAILED",
           "plan": "test-plans/tender-process/bid-supply-chain-management.md"
         }
@@ -57,13 +57,13 @@
       "health": "failing",
       "summary": {
         "totalPlans": 2,
-        "totalRuns": 106,
-        "last7Runs": 6,
+        "totalRuns": 107,
+        "last7Runs": 7,
         "last7Pass": 0,
         "last7PassPct": 0,
         "failingFlows": 1,
         "lastRun": {
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "result": "FAILED",
           "plan": "test-plans/invoice-process/bas.md"
         }
@@ -80,13 +80,13 @@
       "health": "failing",
       "summary": {
         "totalPlans": 56,
-        "totalRuns": 1744,
-        "last7Runs": 120,
-        "last7Pass": 48,
+        "totalRuns": 1764,
+        "last7Runs": 140,
+        "last7Pass": 56,
         "last7PassPct": 40,
         "failingFlows": 33,
         "lastRun": {
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "result": "FAILED",
           "plan": "test-plans/auth/01-authentication-account-creation.md"
         }
@@ -103,13 +103,13 @@
       "health": "failing",
       "summary": {
         "totalPlans": 1,
-        "totalRuns": 87,
-        "last7Runs": 6,
+        "totalRuns": 88,
+        "last7Runs": 7,
         "last7Pass": 0,
         "last7PassPct": 0,
         "failingFlows": 1,
         "lastRun": {
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "result": "FAILED",
           "plan": "test-plans/tender-process/ecdedea-tender-process.md"
         }
@@ -149,13 +149,13 @@
       "health": "failing",
       "summary": {
         "totalPlans": 3,
-        "totalRuns": 244,
-        "last7Runs": 18,
+        "totalRuns": 247,
+        "last7Runs": 21,
         "last7Pass": 0,
         "last7PassPct": 0,
         "failingFlows": 4,
         "lastRun": {
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "result": "FAILED",
           "plan": "test-plans/invoice-process/bas.md"
         }
@@ -195,13 +195,13 @@
       "health": "failing",
       "summary": {
         "totalPlans": 15,
-        "totalRuns": 174,
-        "last7Runs": 24,
-        "last7Pass": 11,
-        "last7PassPct": 46,
+        "totalRuns": 182,
+        "last7Runs": 32,
+        "last7Pass": 16,
+        "last7PassPct": 50,
         "failingFlows": 3,
         "lastRun": {
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "result": "FAILED",
           "plan": "test-plans/administrative-functions/admin-functions-crud.md"
         }
@@ -218,13 +218,13 @@
       "health": "failing",
       "summary": {
         "totalPlans": 2,
-        "totalRuns": 234,
-        "last7Runs": 12,
+        "totalRuns": 236,
+        "last7Runs": 14,
         "last7Pass": 0,
         "last7PassPct": 0,
         "failingFlows": 2,
         "lastRun": {
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "result": "FAILED",
           "plan": "test-plans/contracting/contracting-lifecycle.md"
         }
@@ -264,13 +264,13 @@
       "health": "healthy",
       "summary": {
         "totalPlans": 24,
-        "totalRuns": 1599,
-        "last7Runs": 114,
-        "last7Pass": 109,
+        "totalRuns": 1618,
+        "last7Runs": 133,
+        "last7Pass": 128,
         "last7PassPct": 96,
         "failingFlows": 0,
         "lastRun": {
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "result": "PASSED",
           "plan": "test-plans/eLeave/acknowledge-leave-approved-without-pay.md"
         }
@@ -304,8 +304,8 @@
   "totals": {
     "totalProjects": 13,
     "totalPlans": 266,
-    "totalRuns": 7370,
-    "last7Runs": 516,
+    "totalRuns": 7460,
+    "last7Runs": 606,
     "failingFlows": 86
   }
 }

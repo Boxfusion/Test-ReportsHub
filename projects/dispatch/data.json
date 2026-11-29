@@ -22,10 +22,10 @@
   "workflowUrl": "https://github.com/Boxfusion/Test-ReportsHub/actions/workflows/run-test.yml",
   "kpis": {
     "totalPlans": 15,
-    "totalRuns": 174,
-    "last7Runs": 24,
-    "last7Pass": 11,
-    "last7PassPct": 46,
+    "totalRuns": 182,
+    "last7Runs": 32,
+    "last7Pass": 16,
+    "last7PassPct": 50,
     "failingFlows": 3,
     "passingFlows": 19,
     "partialFlows": 1,
@@ -33,57 +33,8 @@
   },
   "heatmap": {
     "weeks": 52,
-    "startDate": "2025-11-30",
+    "startDate": "2025-12-07",
     "days": [
-      {
-        "iso": "2025-11-30",
-        "runs": 0,
-        "passed": 0,
-        "failed": 0,
-        "partial": 0
-      },
-      {
-        "iso": "2025-12-01",
-        "runs": 0,
-        "passed": 0,
-        "failed": 0,
-        "partial": 0
-      },
-      {
-        "iso": "2025-12-02",
-        "runs": 0,
-        "passed": 0,
-        "failed": 0,
-        "partial": 0
-      },
-      {
-        "iso": "2025-12-03",
-        "runs": 0,
-        "passed": 0,
-        "failed": 0,
-        "partial": 0
-      },
-      {
-        "iso": "2025-12-04",
-        "runs": 0,
-        "passed": 0,
-        "failed": 0,
-        "partial": 0
-      },
-      {
-        "iso": "2025-12-05",
-        "runs": 0,
-        "passed": 0,
-        "failed": 0,
-        "partial": 0
-      },
-      {
-        "iso": "2025-12-06",
-        "runs": 0,
-        "passed": 0,
-        "failed": 0,
-        "partial": 0
-      },
       {
         "iso": "2025-12-07",
         "runs": 0,
@@ -2582,6 +2533,55 @@
         "passed": 5,
         "failed": 3,
         "partial": 0
+      },
+      {
+        "iso": "2026-11-29",
+        "runs": 8,
+        "passed": 5,
+        "failed": 3,
+        "partial": 0
+      },
+      {
+        "iso": "2026-11-30",
+        "runs": 0,
+        "passed": 0,
+        "failed": 0,
+        "partial": 0
+      },
+      {
+        "iso": "2026-12-01",
+        "runs": 0,
+        "passed": 0,
+        "failed": 0,
+        "partial": 0
+      },
+      {
+        "iso": "2026-12-02",
+        "runs": 0,
+        "passed": 0,
+        "failed": 0,
+        "partial": 0
+      },
+      {
+        "iso": "2026-12-03",
+        "runs": 0,
+        "passed": 0,
+        "failed": 0,
+        "partial": 0
+      },
+      {
+        "iso": "2026-12-04",
+        "runs": 0,
+        "passed": 0,
+        "failed": 0,
+        "partial": 0
+      },
+      {
+        "iso": "2026-12-05",
+        "runs": 0,
+        "passed": 0,
+        "failed": 0,
+        "partial": 0
       }
     ]
   },
@@ -2601,14 +2601,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2026-11-28",
+            "date": "2026-11-29",
             "result": "FAILED",
-            "duration": "425.6s",
+            "duration": "421.7s",
             "variant": null,
-            "reportHref": "test-reports/2026-11-28/admin-functions-crud.md"
+            "reportHref": "test-reports/2026-11-29/admin-functions-crud.md"
           },
-          "runCount": 61,
+          "runCount": 62,
           "history": [
+            {
+              "date": "2026-11-29",
+              "result": "FAILED",
+              "duration": "421.7s",
+              "variant": null
+            },
             {
               "date": "2026-11-28",
               "result": "FAILED",
@@ -2674,12 +2680,6 @@
               "result": "FAILED",
               "duration": "917s",
               "variant": null
-            },
-            {
-              "date": "2026-11-16",
-              "result": "FAILED",
-              "duration": "964.3s",
-              "variant": null
             }
           ],
           "bugs": [
@@ -2699,14 +2699,20 @@
           "rowStatus": "passing",
           "status": "PASSED",
           "last": {
-            "date": "2026-11-28",
+            "date": "2026-11-29",
             "result": "PASSED",
-            "duration": "172.6s",
+            "duration": "169s",
             "variant": null,
-            "reportHref": "test-reports/2026-11-28/agents.md"
+            "reportHref": "test-reports/2026-11-29/agents.md"
           },
-          "runCount": 47,
+          "runCount": 48,
           "history": [
+            {
+              "date": "2026-11-29",
+              "result": "PASSED",
+              "duration": "169s",
+              "variant": null
+            },
             {
               "date": "2026-11-28",
               "result": "PASSED",
@@ -2772,12 +2778,6 @@
               "result": "FAILED",
               "duration": "419.9s",
               "variant": null
-            },
-            {
-              "date": "2026-11-13",
-              "result": "FAILED",
-              "duration": "411.1s",
-              "variant": null
             }
           ],
           "bugs": []
@@ -2792,14 +2792,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2026-11-28",
+            "date": "2026-11-29",
             "result": "FAILED",
-            "duration": "197.7s",
+            "duration": "195.7s",
             "variant": null,
-            "reportHref": "test-reports/2026-11-28/crews.md"
+            "reportHref": "test-reports/2026-11-29/crews.md"
           },
-          "runCount": 17,
+          "runCount": 18,
           "history": [
+            {
+              "date": "2026-11-29",
+              "result": "FAILED",
+              "duration": "195.7s",
+              "variant": null
+            },
             {
               "date": "2026-11-28",
               "result": "FAILED",
@@ -2865,12 +2871,6 @@
               "result": "FAILED",
               "duration": "449.9s",
               "variant": null
-            },
-            {
-              "date": "2026-10-10",
-              "result": "FAILED",
-              "duration": "427.5s",
-              "variant": null
             }
           ],
           "bugs": []
@@ -2885,14 +2885,20 @@
           "rowStatus": "passing",
           "status": "PASSED",
           "last": {
-            "date": "2026-11-28",
+            "date": "2026-11-29",
             "result": "PASSED",
-            "duration": "171.2s",
+            "duration": "172.2s",
             "variant": null,
-            "reportHref": "test-reports/2026-11-28/devices.md"
+            "reportHref": "test-reports/2026-11-29/devices.md"
           },
-          "runCount": 6,
+          "runCount": 7,
           "history": [
+            {
+              "date": "2026-11-29",
+              "result": "PASSED",
+              "duration": "172.2s",
+              "variant": null
+            },
             {
               "date": "2026-11-28",
               "result": "PASSED",
@@ -2942,14 +2948,20 @@
           "rowStatus": "passing",
           "status": "PASSED",
           "last": {
-            "date": "2026-11-28",
+            "date": "2026-11-29",
             "result": "PASSED",
-            "duration": "141.1s",
+            "duration": "141.6s",
             "variant": null,
-            "reportHref": "test-reports/2026-11-28/incident-types.md"
+            "reportHref": "test-reports/2026-11-29/incident-types.md"
           },
-          "runCount": 8,
+          "runCount": 9,
           "history": [
+            {
+              "date": "2026-11-29",
+              "result": "PASSED",
+              "duration": "141.6s",
+              "variant": null
+            },
             {
               "date": "2026-11-28",
               "result": "PASSED",
@@ -3011,14 +3023,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2026-11-28",
+            "date": "2026-11-29",
             "result": "FAILED",
-            "duration": "205.6s",
+            "duration": "206.4s",
             "variant": null,
-            "reportHref": "test-reports/2026-11-28/points-of-interest.md"
+            "reportHref": "test-reports/2026-11-29/points-of-interest.md"
           },
-          "runCount": 4,
+          "runCount": 5,
           "history": [
+            {
+              "date": "2026-11-29",
+              "result": "FAILED",
+              "duration": "206.4s",
+              "variant": null
+            },
             {
               "date": "2026-11-28",
               "result": "FAILED",
@@ -3056,14 +3074,20 @@
           "rowStatus": "passing",
           "status": "PASSED",
           "last": {
-            "date": "2026-11-28",
+            "date": "2026-11-29",
             "result": "PASSED",
-            "duration": "194.5s",
+            "duration": "195.3s",
             "variant": null,
-            "reportHref": "test-reports/2026-11-28/resources.md"
+            "reportHref": "test-reports/2026-11-29/resources.md"
           },
-          "runCount": 3,
+          "runCount": 4,
           "history": [
+            {
+              "date": "2026-11-29",
+              "result": "PASSED",
+              "duration": "195.3s",
+              "variant": null
+            },
             {
               "date": "2026-11-28",
               "result": "PASSED",
@@ -3095,14 +3119,20 @@
           "rowStatus": "passing",
           "status": "PASSED",
           "last": {
-            "date": "2026-11-28",
+            "date": "2026-11-29",
             "result": "PASSED",
-            "duration": "164.5s",
+            "duration": "164.2s",
             "variant": null,
-            "reportHref": "test-reports/2026-11-28/shift-assignment.md"
+            "reportHref": "test-reports/2026-11-29/shift-assignment.md"
           },
-          "runCount": 3,
+          "runCount": 4,
           "history": [
+            {
+              "date": "2026-11-29",
+              "result": "PASSED",
+              "duration": "164.2s",
+              "variant": null
+            },
             {
               "date": "2026-11-28",
               "result": "PASSED",
@@ -3285,7 +3315,7 @@
           "badges": [
             {
               "kind": "updated",
-              "text": "UPDATED · spec edited after last run"
+              "text": "UPDATED · plan edited after last run"
             }
           ],
           "rowStatus": "passing",
@@ -3392,6 +3422,83 @@
     }
   ],
   "timeline": [
+    {
+      "date": "2026-11-29",
+      "runs": [
+        {
+          "plan": "test-plans/administrative-functions/admin-functions-crud.md",
+          "planDisplay": "administrative-functions/admin-functions-crud.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "421.7s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2026-11-29/admin-functions-crud.md"
+        },
+        {
+          "plan": "test-plans/administrative-functions/agents.md",
+          "planDisplay": "administrative-functions/agents.md",
+          "variant": null,
+          "result": "PASSED",
+          "duration": "169s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2026-11-29/agents.md"
+        },
+        {
+          "plan": "test-plans/administrative-functions/crews.md",
+          "planDisplay": "administrative-functions/crews.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "195.7s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2026-11-29/crews.md"
+        },
+        {
+          "plan": "test-plans/administrative-functions/devices.md",
+          "planDisplay": "administrative-functions/devices.md",
+          "variant": null,
+          "result": "PASSED",
+          "duration": "172.2s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2026-11-29/devices.md"
+        },
+        {
+          "plan": "test-plans/administrative-functions/incident-types.md",
+          "planDisplay": "administrative-functions/incident-types.md",
+          "variant": null,
+          "result": "PASSED",
+          "duration": "141.6s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2026-11-29/incident-types.md"
+        },
+        {
+          "plan": "test-plans/administrative-functions/points-of-interest.md",
+          "planDisplay": "administrative-functions/points-of-interest.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "206.4s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2026-11-29/points-of-interest.md"
+        },
+        {
+          "plan": "test-plans/administrative-functions/resources.md",
+          "planDisplay": "administrative-functions/resources.md",
+          "variant": null,
+          "result": "PASSED",
+          "duration": "195.3s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2026-11-29/resources.md"
+        },
+        {
+          "plan": "test-plans/administrative-functions/shift-assignment.md",
+          "planDisplay": "administrative-functions/shift-assignment.md",
+          "variant": null,
+          "result": "PASSED",
+          "duration": "164.2s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2026-11-29/shift-assignment.md"
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "runs": [
@@ -5274,5 +5381,5 @@
       ]
     }
   ],
-  "generated": "2026-11-28T02:26:41.564Z"
+  "generated": "2026-11-29T02:30:04.659Z"
 }
