@@ -27,7 +27,7 @@
   "workflowUrl": "https://github.com/Boxfusion/Test-ReportsHub/actions/workflows/run-test.yml",
   "kpis": {
     "totalPlans": 3,
-    "totalRuns": 259,
+    "totalRuns": 262,
     "last7Runs": 21,
     "last7Pass": 0,
     "last7PassPct": 0,
@@ -2576,9 +2576,9 @@
       },
       {
         "iso": "2026-12-04",
-        "runs": 0,
+        "runs": 3,
         "passed": 0,
-        "failed": 0,
+        "failed": 3,
         "partial": 0
       },
       {
@@ -2606,14 +2606,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2026-12-03",
+            "date": "2026-12-04",
             "result": "FAILED",
-            "duration": "21.8s",
+            "duration": "40.2s",
             "variant": null,
-            "reportHref": "test-reports/2026-12-03/bas.md"
+            "reportHref": "test-reports/2026-12-04/bas.md"
           },
-          "runCount": 81,
+          "runCount": 82,
           "history": [
+            {
+              "date": "2026-12-04",
+              "result": "FAILED",
+              "duration": "40.2s",
+              "variant": null
+            },
             {
               "date": "2026-12-03",
               "result": "FAILED",
@@ -2679,12 +2685,6 @@
               "result": "FAILED",
               "duration": "44.8s",
               "variant": null
-            },
-            {
-              "date": "2026-11-21",
-              "result": "FAILED",
-              "duration": "24s",
-              "variant": null
             }
           ],
           "bugs": []
@@ -2699,14 +2699,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2026-12-03",
+            "date": "2026-12-04",
             "result": "FAILED",
-            "duration": "315.7s",
+            "duration": "316.8s",
             "variant": null,
-            "reportHref": "test-reports/2026-12-03/dbe-logis.md"
+            "reportHref": "test-reports/2026-12-04/dbe-logis.md"
           },
-          "runCount": 78,
+          "runCount": 79,
           "history": [
+            {
+              "date": "2026-12-04",
+              "result": "FAILED",
+              "duration": "316.8s",
+              "variant": null
+            },
             {
               "date": "2026-12-03",
               "result": "FAILED",
@@ -2772,12 +2778,6 @@
               "result": "FAILED",
               "duration": "312.7s",
               "variant": null
-            },
-            {
-              "date": "2026-11-21",
-              "result": "FAILED",
-              "duration": "313.2s",
-              "variant": null
             }
           ],
           "bugs": []
@@ -2792,14 +2792,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2026-12-03",
+            "date": "2026-12-04",
             "result": "FAILED",
-            "duration": "37.3s",
+            "duration": "41.3s",
             "variant": null,
-            "reportHref": "test-reports/2026-12-03/logis.md"
+            "reportHref": "test-reports/2026-12-04/logis.md"
           },
-          "runCount": 81,
+          "runCount": 82,
           "history": [
+            {
+              "date": "2026-12-04",
+              "result": "FAILED",
+              "duration": "41.3s",
+              "variant": null
+            },
             {
               "date": "2026-12-03",
               "result": "FAILED",
@@ -2865,12 +2871,6 @@
               "result": "FAILED",
               "duration": "36.9s",
               "variant": null
-            },
-            {
-              "date": "2026-11-21",
-              "result": "FAILED",
-              "duration": "36.7s",
-              "variant": null
             }
           ],
           "bugs": [
@@ -2884,6 +2884,38 @@
     }
   ],
   "timeline": [
+    {
+      "date": "2026-12-04",
+      "runs": [
+        {
+          "plan": "test-plans/invoice-process/bas.md",
+          "planDisplay": "invoice-process/bas.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "40.2s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2026-12-04/bas.md"
+        },
+        {
+          "plan": "test-plans/invoice-process/dbe-logis.md",
+          "planDisplay": "invoice-process/dbe-logis.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "316.8s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2026-12-04/dbe-logis.md"
+        },
+        {
+          "plan": "test-plans/invoice-process/logis.md",
+          "planDisplay": "invoice-process/logis.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "41.3s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2026-12-04/logis.md"
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "runs": [
@@ -5631,5 +5663,5 @@
       ]
     }
   ],
-  "generated": "2026-12-03T02:36:58.011Z"
+  "generated": "2026-12-04T02:39:28.643Z"
 }
