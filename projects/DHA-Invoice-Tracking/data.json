@@ -27,7 +27,7 @@
   "workflowUrl": "https://github.com/Boxfusion/Test-ReportsHub/actions/workflows/run-test.yml",
   "kpis": {
     "totalPlans": 2,
-    "totalRuns": 112,
+    "totalRuns": 113,
     "last7Runs": 7,
     "last7Pass": 0,
     "last7PassPct": 0,
@@ -2583,9 +2583,9 @@
       },
       {
         "iso": "2026-12-05",
-        "runs": 0,
+        "runs": 1,
         "passed": 0,
-        "failed": 0,
+        "failed": 1,
         "partial": 0
       }
     ]
@@ -2606,14 +2606,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2026-12-04",
+            "date": "2026-12-05",
             "result": "FAILED",
-            "duration": "117.8s",
+            "duration": "187.7s",
             "variant": null,
-            "reportHref": "test-reports/2026-12-04/bas.md"
+            "reportHref": "test-reports/2026-12-05/bas.md"
           },
-          "runCount": 99,
+          "runCount": 100,
           "history": [
+            {
+              "date": "2026-12-05",
+              "result": "FAILED",
+              "duration": "187.7s",
+              "variant": null
+            },
             {
               "date": "2026-12-04",
               "result": "FAILED",
@@ -2678,12 +2684,6 @@
               "date": "2026-11-24",
               "result": "FAILED",
               "duration": "117.2s",
-              "variant": null
-            },
-            {
-              "date": "2026-11-23",
-              "result": "FAILED",
-              "duration": "136.8s",
               "variant": null
             }
           ],
@@ -2787,6 +2787,20 @@
     }
   ],
   "timeline": [
+    {
+      "date": "2026-12-05",
+      "runs": [
+        {
+          "plan": "test-plans/invoice-process/bas.md",
+          "planDisplay": "invoice-process/bas.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "187.7s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2026-12-05/bas.md"
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "runs": [
@@ -4261,5 +4275,5 @@
       ]
     }
   ],
-  "generated": "2026-12-04T02:39:28.008Z"
+  "generated": "2026-12-05T02:27:04.026Z"
 }

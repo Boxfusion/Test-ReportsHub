@@ -1,0 +1,11 @@
+# Report: send-back-dialog
+
+**Date:** 2026-12-05T00:27Z
+**Plan:** test-plans/eLeave/send-back-dialog.md
+**Spec:** projects/HCM/test-plans/eLeave/send-back-dialog.spec.ts
+**Execution Mode:** ci-nightly
+**Result:** PASSED
+**Duration:** 11.1s
+**Run:** https://github.com/Boxfusion/Test-ReportsHub/actions/runs/47454415549
+
+_Triggered by the nightly schedule._
