@@ -1,0 +1,26 @@
+<testsuites id="" name="" tests="11" failures="0" skipped="0" errors="0" time="205.26490399999997">
+<testsuite name="projects/dispatch/test-plans/administrative-functions/shift-assignment.spec.ts" timestamp="2026-12-09T02:23:14.399Z" hostname="" tests="11" failures="0" skipped="0" time="204.105" errors="0">
+<testcase name="ADMIN-2.16 — Shift Assignment › TC-01: Log in to NC Dispatch" classname="projects/dispatch/test-plans/administrative-functions/shift-assignment.spec.ts" time="10.032">
+</testcase>
+<testcase name="ADMIN-2.16 — Shift Assignment › TC-02: Search for a shift assignment" classname="projects/dispatch/test-plans/administrative-functions/shift-assignment.spec.ts" time="19.302">
+</testcase>
+<testcase name="ADMIN-2.16 — Shift Assignment › TC-03: Open Add Shift Assignment dialog" classname="projects/dispatch/test-plans/administrative-functions/shift-assignment.spec.ts" time="16.73">
+</testcase>
+<testcase name="ADMIN-2.16 — Shift Assignment › TC-04: Export shift assignments" classname="projects/dispatch/test-plans/administrative-functions/shift-assignment.spec.ts" time="19.655">
+</testcase>
+<testcase name="ADMIN-2.16 — Shift Assignment › TC-05: View shift assignment details" classname="projects/dispatch/test-plans/administrative-functions/shift-assignment.spec.ts" time="18.826">
+</testcase>
+<testcase name="ADMIN-2.16 — Shift Assignment › TC-06: Edit shift assignment from details view" classname="projects/dispatch/test-plans/administrative-functions/shift-assignment.spec.ts" time="18.947">
+</testcase>
+<testcase name="ADMIN-2.16 — Shift Assignment › TC-07: Cancel edit in details view" classname="projects/dispatch/test-plans/administrative-functions/shift-assignment.spec.ts" time="19.308">
+</testcase>
+<testcase name="ADMIN-2.16 — Shift Assignment › TC-08: Save edit in details view" classname="projects/dispatch/test-plans/administrative-functions/shift-assignment.spec.ts" time="20.95">
+</testcase>
+<testcase name="ADMIN-2.16 — Shift Assignment › TC-09: Edit shift assignment from index" classname="projects/dispatch/test-plans/administrative-functions/shift-assignment.spec.ts" time="18.608">
+</testcase>
+<testcase name="ADMIN-2.16 — Shift Assignment › TC-10: Save edit from index edit view" classname="projects/dispatch/test-plans/administrative-functions/shift-assignment.spec.ts" time="21.092">
+</testcase>
+<testcase name="ADMIN-2.16 — Shift Assignment › TC-11: Cancel edit from index edit view" classname="projects/dispatch/test-plans/administrative-functions/shift-assignment.spec.ts" time="20.655">
+</testcase>
+</testsuite>
+</testsuites>

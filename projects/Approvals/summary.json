@@ -1,12 +1,12 @@
 {
   "totalPlans": 33,
-  "totalRuns": 3268,
+  "totalRuns": 3303,
   "last7Runs": 245,
   "last7Pass": 0,
   "last7PassPct": 0,
   "failingFlows": 35,
   "lastRun": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "result": "FAILED",
     "plan": "test-plans/Memo/_adhoc-craig-myitems-retract.md"
   }

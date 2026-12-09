@@ -1,0 +1,568 @@
+{
+  "config": {
+    "argv": [
+      "/opt/hostedtoolcache/node/20.20.2/x64/bin/node",
+      "/home/runner/work/Test-ReportsHub/Test-ReportsHub/node_modules/.bin/playwright",
+      "test",
+      "projects/dispatch/test-plans/administrative-functions/shift-assignment.spec.ts",
+      "--config=playwright.config.ci.ts"
+    ],
+    "configFile": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/playwright.config.ci.ts",
+    "rootDir": "/home/runner/work/Test-ReportsHub/Test-ReportsHub",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "ci": {
+        "commitHref": "https://github.com/Boxfusion/Test-ReportsHub/commit/2efc3ed1985bc84eac600d1cab8fe0fef6f1b55c",
+        "commitHash": "2efc3ed1985bc84eac600d1cab8fe0fef6f1b55c",
+        "buildHref": "https://github.com/Boxfusion/Test-ReportsHub/actions/runs/48196014485"
+      },
+      "gitCommit": {
+        "shortHash": "2efc3ed",
+        "hash": "2efc3ed1985bc84eac600d1cab8fe0fef6f1b55c",
+        "subject": "ci: nightly run 2026-12-08",
+        "body": "ci: nightly run 2026-12-08\n",
+        "author": {
+          "name": "Boxfusion CI",
+          "email": "ci@boxfusion",
+          "time": 1796696795000
+        },
+        "committer": {
+          "name": "Boxfusion CI",
+          "email": "ci@boxfusion",
+          "time": 1796696795000
+        },
+        "branch": "main"
+      },
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/Boxfusion/Test-ReportsHub/commit/2efc3ed1985bc84eac600d1cab8fe0fef6f1b55c",
+            "commitHash": "2efc3ed1985bc84eac600d1cab8fe0fef6f1b55c",
+            "buildHref": "https://github.com/Boxfusion/Test-ReportsHub/actions/runs/48196014485"
+          },
+          "gitCommit": {
+            "shortHash": "2efc3ed",
+            "hash": "2efc3ed1985bc84eac600d1cab8fe0fef6f1b55c",
+            "subject": "ci: nightly run 2026-12-08",
+            "body": "ci: nightly run 2026-12-08\n",
+            "author": {
+              "name": "Boxfusion CI",
+              "email": "ci@boxfusion",
+              "time": 1796696795000
+            },
+            "committer": {
+              "name": "Boxfusion CI",
+              "email": "ci@boxfusion",
+              "time": 1796696795000
+            },
+            "branch": "main"
+          },
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/home/runner/work/Test-ReportsHub/Test-ReportsHub",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/home/runner/work/Test-ReportsHub/Test-ReportsHub/ci-results/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/Boxfusion/Test-ReportsHub/commit/2efc3ed1985bc84eac600d1cab8fe0fef6f1b55c",
+            "commitHash": "2efc3ed1985bc84eac600d1cab8fe0fef6f1b55c",
+            "buildHref": "https://github.com/Boxfusion/Test-ReportsHub/actions/runs/48196014485"
+          },
+          "gitCommit": {
+            "shortHash": "2efc3ed",
+            "hash": "2efc3ed1985bc84eac600d1cab8fe0fef6f1b55c",
+            "subject": "ci: nightly run 2026-12-08",
+            "body": "ci: nightly run 2026-12-08\n",
+            "author": {
+              "name": "Boxfusion CI",
+              "email": "ci@boxfusion",
+              "time": 1796696795000
+            },
+            "committer": {
+              "name": "Boxfusion CI",
+              "email": "ci@boxfusion",
+              "time": 1796696795000
+            },
+            "branch": "main"
+          },
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/home/runner/work/Test-ReportsHub/Test-ReportsHub",
+        "snapshotDir": "/home/runner/work/Test-ReportsHub/Test-ReportsHub",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 90000,
+        "use": {
+          "screenshot": "only-on-failure",
+          "trace": "retain-on-failure",
+          "video": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "ci-results/results.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "ci-results/junit.xml"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "projects/dispatch/test-plans/administrative-functions/shift-assignment.spec.ts",
+      "file": "projects/dispatch/test-plans/administrative-functions/shift-assignment.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "ADMIN-2.16 — Shift Assignment",
+          "file": "projects/dispatch/test-plans/administrative-functions/shift-assignment.spec.ts",
+          "line": 74,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-01: Log in to NC Dispatch",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10032,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-09T02:23:14.840Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "332554643f346c8603d3-3a67530990a277c34012",
+              "file": "projects/dispatch/test-plans/administrative-functions/shift-assignment.spec.ts",
+              "line": 76,
+              "column": 3
+            },
+            {
+              "title": "TC-02: Search for a shift assignment",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 19302,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-09T02:23:24.965Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "332554643f346c8603d3-b8ac691ae63d06591e0f",
+              "file": "projects/dispatch/test-plans/administrative-functions/shift-assignment.spec.ts",
+              "line": 82,
+              "column": 3
+            },
+            {
+              "title": "TC-03: Open Add Shift Assignment dialog",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 16730,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-09T02:23:44.281Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "332554643f346c8603d3-c7731c27181ebac794c8",
+              "file": "projects/dispatch/test-plans/administrative-functions/shift-assignment.spec.ts",
+              "line": 92,
+              "column": 3
+            },
+            {
+              "title": "TC-04: Export shift assignments",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 19655,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-09T02:24:01.028Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "332554643f346c8603d3-e31d42af3af2603e9f84",
+              "file": "projects/dispatch/test-plans/administrative-functions/shift-assignment.spec.ts",
+              "line": 102,
+              "column": 3
+            },
+            {
+              "title": "TC-05: View shift assignment details",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 18826,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-09T02:24:20.699Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "332554643f346c8603d3-2f7c1b605ca5bd962c91",
+              "file": "projects/dispatch/test-plans/administrative-functions/shift-assignment.spec.ts",
+              "line": 114,
+              "column": 3
+            },
+            {
+              "title": "TC-06: Edit shift assignment from details view",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 18947,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-09T02:24:39.543Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "332554643f346c8603d3-306818c40fb794f037d1",
+              "file": "projects/dispatch/test-plans/administrative-functions/shift-assignment.spec.ts",
+              "line": 124,
+              "column": 3
+            },
+            {
+              "title": "TC-07: Cancel edit in details view",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 19308,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-09T02:24:58.503Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "332554643f346c8603d3-77851c9d2dcb3f362f52",
+              "file": "projects/dispatch/test-plans/administrative-functions/shift-assignment.spec.ts",
+              "line": 135,
+              "column": 3
+            },
+            {
+              "title": "TC-08: Save edit in details view",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 20950,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-09T02:25:17.826Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "332554643f346c8603d3-3aa706ab6fc198ae4086",
+              "file": "projects/dispatch/test-plans/administrative-functions/shift-assignment.spec.ts",
+              "line": 148,
+              "column": 3
+            },
+            {
+              "title": "TC-09: Edit shift assignment from index",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 18608,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-09T02:25:38.797Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "332554643f346c8603d3-034046177f157816e323",
+              "file": "projects/dispatch/test-plans/administrative-functions/shift-assignment.spec.ts",
+              "line": 164,
+              "column": 3
+            },
+            {
+              "title": "TC-10: Save edit from index edit view",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 21092,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-09T02:25:57.422Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "332554643f346c8603d3-b02bee279ecb13b9a83c",
+              "file": "projects/dispatch/test-plans/administrative-functions/shift-assignment.spec.ts",
+              "line": 174,
+              "column": 3
+            },
+            {
+              "title": "TC-11: Cancel edit from index edit view",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 20655,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-09T02:26:18.532Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "332554643f346c8603d3-ed621a6ab4a7195b531a",
+              "file": "projects/dispatch/test-plans/administrative-functions/shift-assignment.spec.ts",
+              "line": 187,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-09T02:23:14.094Z",
+    "duration": 205264.90399999998,
+    "expected": 11,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
