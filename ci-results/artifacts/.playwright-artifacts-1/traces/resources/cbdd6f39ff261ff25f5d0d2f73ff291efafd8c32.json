@@ -1,0 +1,1 @@
+{"negotiateVersion":1,"connectionId":"pDf0y_SYrWu8rKSP0XaAow","connectionToken":"OztWJRSqArnOcJ-co7rCFw","availableTransports":[{"transport":"ServerSentEvents","transferFormats":["Text"]},{"transport":"LongPolling","transferFormats":["Text","Binary"]}]}
