@@ -27,7 +27,7 @@
   "workflowUrl": "https://github.com/Boxfusion/Test-ReportsHub/actions/workflows/run-test.yml",
   "kpis": {
     "totalPlans": 1,
-    "totalRuns": 99,
+    "totalRuns": 100,
     "last7Runs": 7,
     "last7Pass": 0,
     "last7PassPct": 0,
@@ -2576,9 +2576,9 @@
       },
       {
         "iso": "2026-12-11",
-        "runs": 0,
+        "runs": 1,
         "passed": 0,
-        "failed": 0,
+        "failed": 1,
         "partial": 0
       },
       {
@@ -2606,14 +2606,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "result": "FAILED",
-            "duration": "1624.5s",
+            "duration": "1933.5s",
             "variant": null,
-            "reportHref": "test-reports/2026-12-10/ecdedea-tender-process.md"
+            "reportHref": "test-reports/2026-12-11/ecdedea-tender-process.md"
           },
-          "runCount": 97,
+          "runCount": 98,
           "history": [
+            {
+              "date": "2026-12-11",
+              "result": "FAILED",
+              "duration": "1933.5s",
+              "variant": null
+            },
             {
               "date": "2026-12-10",
               "result": "FAILED",
@@ -2679,12 +2685,6 @@
               "result": "FAILED",
               "duration": "1415.6s",
               "variant": null
-            },
-            {
-              "date": "2026-11-29",
-              "result": "FAILED",
-              "duration": "1402.7s",
-              "variant": null
             }
           ],
           "bugs": []
@@ -2693,6 +2693,20 @@
     }
   ],
   "timeline": [
+    {
+      "date": "2026-12-11",
+      "runs": [
+        {
+          "plan": "test-plans/tender-process/ecdedea-tender-process.md",
+          "planDisplay": "tender-process/ecdedea-tender-process.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "1933.5s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2026-12-11/ecdedea-tender-process.md"
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "runs": [
@@ -4060,5 +4074,5 @@
       ]
     }
   ],
-  "generated": "2026-12-10T02:30:36.606Z"
+  "generated": "2026-12-11T02:30:46.142Z"
 }
