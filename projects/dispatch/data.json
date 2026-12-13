@@ -22,10 +22,10 @@
   "workflowUrl": "https://github.com/Boxfusion/Test-ReportsHub/actions/workflows/run-test.yml",
   "kpis": {
     "totalPlans": 15,
-    "totalRuns": 254,
-    "last7Runs": 40,
+    "totalRuns": 259,
+    "last7Runs": 39,
     "last7Pass": 17,
-    "last7PassPct": 43,
+    "last7PassPct": 44,
     "failingFlows": 4,
     "passingFlows": 18,
     "partialFlows": 1,
@@ -33,57 +33,8 @@
   },
   "heatmap": {
     "weeks": 52,
-    "startDate": "2025-12-14",
+    "startDate": "2025-12-21",
     "days": [
-      {
-        "iso": "2025-12-14",
-        "runs": 0,
-        "passed": 0,
-        "failed": 0,
-        "partial": 0
-      },
-      {
-        "iso": "2025-12-15",
-        "runs": 0,
-        "passed": 0,
-        "failed": 0,
-        "partial": 0
-      },
-      {
-        "iso": "2025-12-16",
-        "runs": 0,
-        "passed": 0,
-        "failed": 0,
-        "partial": 0
-      },
-      {
-        "iso": "2025-12-17",
-        "runs": 0,
-        "passed": 0,
-        "failed": 0,
-        "partial": 0
-      },
-      {
-        "iso": "2025-12-18",
-        "runs": 0,
-        "passed": 0,
-        "failed": 0,
-        "partial": 0
-      },
-      {
-        "iso": "2025-12-19",
-        "runs": 0,
-        "passed": 0,
-        "failed": 0,
-        "partial": 0
-      },
-      {
-        "iso": "2025-12-20",
-        "runs": 0,
-        "passed": 0,
-        "failed": 0,
-        "partial": 0
-      },
       {
         "iso": "2025-12-21",
         "runs": 0,
@@ -2582,6 +2533,55 @@
         "passed": 1,
         "failed": 2,
         "partial": 0
+      },
+      {
+        "iso": "2026-12-13",
+        "runs": 5,
+        "passed": 2,
+        "failed": 3,
+        "partial": 0
+      },
+      {
+        "iso": "2026-12-14",
+        "runs": 0,
+        "passed": 0,
+        "failed": 0,
+        "partial": 0
+      },
+      {
+        "iso": "2026-12-15",
+        "runs": 0,
+        "passed": 0,
+        "failed": 0,
+        "partial": 0
+      },
+      {
+        "iso": "2026-12-16",
+        "runs": 0,
+        "passed": 0,
+        "failed": 0,
+        "partial": 0
+      },
+      {
+        "iso": "2026-12-17",
+        "runs": 0,
+        "passed": 0,
+        "failed": 0,
+        "partial": 0
+      },
+      {
+        "iso": "2026-12-18",
+        "runs": 0,
+        "passed": 0,
+        "failed": 0,
+        "partial": 0
+      },
+      {
+        "iso": "2026-12-19",
+        "runs": 0,
+        "passed": 0,
+        "failed": 0,
+        "partial": 0
       }
     ]
   },
@@ -2601,14 +2601,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2026-12-12",
+            "date": "2026-12-13",
             "result": "FAILED",
-            "duration": "508.5s",
+            "duration": "415.7s",
             "variant": null,
-            "reportHref": "test-reports/2026-12-12/admin-functions-crud.md"
+            "reportHref": "test-reports/2026-12-13/admin-functions-crud.md"
           },
-          "runCount": 75,
+          "runCount": 76,
           "history": [
+            {
+              "date": "2026-12-13",
+              "result": "FAILED",
+              "duration": "415.7s",
+              "variant": null
+            },
             {
               "date": "2026-12-12",
               "result": "FAILED",
@@ -2674,12 +2680,6 @@
               "result": "FAILED",
               "duration": "476.7s",
               "variant": null
-            },
-            {
-              "date": "2026-12-01",
-              "result": "FAILED",
-              "duration": "402.9s",
-              "variant": null
             }
           ],
           "bugs": [
@@ -2699,14 +2699,20 @@
           "rowStatus": "passing",
           "status": "PASSED",
           "last": {
-            "date": "2026-12-12",
+            "date": "2026-12-13",
             "result": "PASSED",
-            "duration": "212.9s",
+            "duration": "166.9s",
             "variant": null,
-            "reportHref": "test-reports/2026-12-12/agents.md"
+            "reportHref": "test-reports/2026-12-13/agents.md"
           },
-          "runCount": 61,
+          "runCount": 62,
           "history": [
+            {
+              "date": "2026-12-13",
+              "result": "PASSED",
+              "duration": "166.9s",
+              "variant": null
+            },
             {
               "date": "2026-12-12",
               "result": "PASSED",
@@ -2772,12 +2778,6 @@
               "result": "PASSED",
               "duration": "196.4s",
               "variant": null
-            },
-            {
-              "date": "2026-12-01",
-              "result": "PASSED",
-              "duration": "164s",
-              "variant": null
             }
           ],
           "bugs": []
@@ -2792,14 +2792,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2026-12-12",
+            "date": "2026-12-13",
             "result": "FAILED",
-            "duration": "242s",
+            "duration": "192.5s",
             "variant": null,
-            "reportHref": "test-reports/2026-12-12/crews.md"
+            "reportHref": "test-reports/2026-12-13/crews.md"
           },
-          "runCount": 30,
+          "runCount": 31,
           "history": [
+            {
+              "date": "2026-12-13",
+              "result": "FAILED",
+              "duration": "192.5s",
+              "variant": null
+            },
             {
               "date": "2026-12-12",
               "result": "FAILED",
@@ -2865,12 +2871,6 @@
               "result": "FAILED",
               "duration": "191.5s",
               "variant": null
-            },
-            {
-              "date": "2026-11-30",
-              "result": "FAILED",
-              "duration": "202.4s",
-              "variant": null
             }
           ],
           "bugs": []
@@ -2881,23 +2881,24 @@
           "spec": "test-plans/administrative-functions/devices.spec.ts",
           "specHref": "test-plans/administrative-functions/devices.spec.ts",
           "canRun": true,
-          "badges": [
-            {
-              "kind": "updated",
-              "text": "UPDATED · plan edited after last run"
-            }
-          ],
+          "badges": [],
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2026-12-11",
+            "date": "2026-12-13",
             "result": "FAILED",
-            "duration": "191.3s",
+            "duration": "187.9s",
             "variant": null,
-            "reportHref": "test-reports/2026-12-11/devices.md"
+            "reportHref": "test-reports/2026-12-13/devices.md"
           },
-          "runCount": 18,
+          "runCount": 19,
           "history": [
+            {
+              "date": "2026-12-13",
+              "result": "FAILED",
+              "duration": "187.9s",
+              "variant": null
+            },
             {
               "date": "2026-12-11",
               "result": "FAILED",
@@ -2963,12 +2964,6 @@
               "result": "FAILED",
               "duration": "199.2s",
               "variant": null
-            },
-            {
-              "date": "2026-11-29",
-              "result": "PASSED",
-              "duration": "172.2s",
-              "variant": null
             }
           ],
           "bugs": []
@@ -2979,23 +2974,24 @@
           "spec": "test-plans/administrative-functions/incident-types.spec.ts",
           "specHref": "test-plans/administrative-functions/incident-types.spec.ts",
           "canRun": true,
-          "badges": [
-            {
-              "kind": "updated",
-              "text": "UPDATED · plan edited after last run"
-            }
-          ],
+          "badges": [],
           "rowStatus": "passing",
           "status": "PASSED",
           "last": {
-            "date": "2026-12-11",
+            "date": "2026-12-13",
             "result": "PASSED",
-            "duration": "140.3s",
+            "duration": "138.7s",
             "variant": null,
-            "reportHref": "test-reports/2026-12-11/incident-types.md"
+            "reportHref": "test-reports/2026-12-13/incident-types.md"
           },
-          "runCount": 19,
+          "runCount": 20,
           "history": [
+            {
+              "date": "2026-12-13",
+              "result": "PASSED",
+              "duration": "138.7s",
+              "variant": null
+            },
             {
               "date": "2026-12-11",
               "result": "PASSED",
@@ -3060,12 +3056,6 @@
               "date": "2026-11-29",
               "result": "PASSED",
               "duration": "141.6s",
-              "variant": null
-            },
-            {
-              "date": "2026-11-28",
-              "result": "PASSED",
-              "duration": "141.1s",
               "variant": null
             }
           ],
@@ -3573,6 +3563,56 @@
     }
   ],
   "timeline": [
+    {
+      "date": "2026-12-13",
+      "runs": [
+        {
+          "plan": "test-plans/administrative-functions/admin-functions-crud.md",
+          "planDisplay": "administrative-functions/admin-functions-crud.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "415.7s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2026-12-13/admin-functions-crud.md"
+        },
+        {
+          "plan": "test-plans/administrative-functions/agents.md",
+          "planDisplay": "administrative-functions/agents.md",
+          "variant": null,
+          "result": "PASSED",
+          "duration": "166.9s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2026-12-13/agents.md"
+        },
+        {
+          "plan": "test-plans/administrative-functions/crews.md",
+          "planDisplay": "administrative-functions/crews.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "192.5s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2026-12-13/crews.md"
+        },
+        {
+          "plan": "test-plans/administrative-functions/devices.md",
+          "planDisplay": "administrative-functions/devices.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "187.9s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2026-12-13/devices.md"
+        },
+        {
+          "plan": "test-plans/administrative-functions/incident-types.md",
+          "planDisplay": "administrative-functions/incident-types.md",
+          "variant": null,
+          "result": "PASSED",
+          "duration": "138.7s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2026-12-13/incident-types.md"
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "runs": [
@@ -6245,5 +6285,5 @@
       ]
     }
   ],
-  "generated": "2026-12-12T02:30:52.572Z"
+  "generated": "2026-12-13T02:34:09.809Z"
 }
