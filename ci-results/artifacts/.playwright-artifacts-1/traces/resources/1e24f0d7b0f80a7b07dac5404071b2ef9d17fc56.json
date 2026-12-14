@@ -1,0 +1,40 @@
+{
+  "result": {
+    "totalCount": 4,
+    "items": [
+      {
+        "id": "53b2461f-fb71-4569-bf92-e0347edf8bc8",
+        "person": {
+          "id": "2816dd44-65e3-4d03-a172-cffad2e7e6fc",
+          "fullName": "Ax Smith"
+        }
+      },
+      {
+        "id": "76acad8d-1ffa-4df5-8fd9-f92cb532e94d",
+        "person": {
+          "id": "8efc10a2-1e5a-4bf8-be31-e9d5a19c4579",
+          "fullName": "Lorraine Bale"
+        }
+      },
+      {
+        "id": "1cb73fbf-46ac-41c1-9339-7a6c6af77df0",
+        "person": {
+          "id": "8739aa16-c028-471e-beb3-11d1e9e68dcc",
+          "fullName": "res smith"
+        }
+      },
+      {
+        "id": "9d3afde6-fe08-40b4-9d6d-488bdd53c7e0",
+        "person": {
+          "id": "04a384b3-f0a5-4cc9-8056-bfb80a25aa81",
+          "fullName": "Tania  Test"
+        }
+      }
+    ]
+  },
+  "targetUrl": null,
+  "success": true,
+  "error": null,
+  "unAuthorizedRequest": false,
+  "__abp": true
+}
