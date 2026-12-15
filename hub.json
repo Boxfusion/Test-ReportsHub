@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T02:34:02.618Z",
+  "generated": "2026-12-15T02:31:53.147Z",
   "projects": [
     {
       "name": "Approvals",
@@ -11,13 +11,13 @@
       "health": "failing",
       "summary": {
         "totalPlans": 33,
-        "totalRuns": 3478,
+        "totalRuns": 3513,
         "last7Runs": 245,
         "last7Pass": 0,
         "last7PassPct": 0,
         "failingFlows": 35,
         "lastRun": {
-          "date": "2026-12-14",
+          "date": "2026-12-15",
           "result": "FAILED",
           "plan": "test-plans/Memo/_adhoc-craig-myitems-retract.md"
         }
@@ -34,13 +34,13 @@
       "health": "failing",
       "summary": {
         "totalPlans": 1,
-        "totalRuns": 107,
+        "totalRuns": 108,
         "last7Runs": 7,
         "last7Pass": 0,
         "last7PassPct": 0,
         "failingFlows": 1,
         "lastRun": {
-          "date": "2026-12-14",
+          "date": "2026-12-15",
           "result": "FAILED",
           "plan": "test-plans/tender-process/bid-supply-chain-management.md"
         }
@@ -57,13 +57,13 @@
       "health": "failing",
       "summary": {
         "totalPlans": 2,
-        "totalRuns": 122,
+        "totalRuns": 123,
         "last7Runs": 7,
         "last7Pass": 0,
         "last7PassPct": 0,
         "failingFlows": 1,
         "lastRun": {
-          "date": "2026-12-14",
+          "date": "2026-12-15",
           "result": "FAILED",
           "plan": "test-plans/invoice-process/bas.md"
         }
@@ -80,13 +80,13 @@
       "health": "failing",
       "summary": {
         "totalPlans": 56,
-        "totalRuns": 2064,
+        "totalRuns": 2084,
         "last7Runs": 140,
         "last7Pass": 56,
         "last7PassPct": 40,
         "failingFlows": 33,
         "lastRun": {
-          "date": "2026-12-14",
+          "date": "2026-12-15",
           "result": "FAILED",
           "plan": "test-plans/auth/01-authentication-account-creation.md"
         }
@@ -103,13 +103,13 @@
       "health": "failing",
       "summary": {
         "totalPlans": 1,
-        "totalRuns": 103,
+        "totalRuns": 104,
         "last7Runs": 7,
         "last7Pass": 0,
         "last7PassPct": 0,
         "failingFlows": 1,
         "lastRun": {
-          "date": "2026-12-14",
+          "date": "2026-12-15",
           "result": "FAILED",
           "plan": "test-plans/tender-process/ecdedea-tender-process.md"
         }
@@ -140,6 +140,29 @@
       "href": "projects/eRecruitment/index.html"
     },
     {
+      "name": "HCM",
+      "displayName": "HCM Admin Portal",
+      "appUrl": "https://pd-hcm-adminportal-qa.shesha.app/",
+      "environment": "QA",
+      "sourceRepo": "https://dev.azure.com/boxfusion/pd-Hcm",
+      "description": "Hybrid Markdown + Playwright test reports for the HCM Admin Portal.",
+      "health": "failing",
+      "summary": {
+        "totalPlans": 24,
+        "totalRuns": 1922,
+        "last7Runs": 133,
+        "last7Pass": 114,
+        "last7PassPct": 86,
+        "failingFlows": 19,
+        "lastRun": {
+          "date": "2026-12-15",
+          "result": "FAILED",
+          "plan": "test-plans/eLeave/acknowledge-leave-approved-without-pay.md"
+        }
+      },
+      "href": "projects/HCM/index.html"
+    },
+    {
       "name": "PD-Invoice-Tracking",
       "displayName": "Invoice Tracking",
       "appUrl": "https://pd-invoicetracking-adminportal-qa.shesha.app/login",
@@ -149,13 +172,13 @@
       "health": "failing",
       "summary": {
         "totalPlans": 3,
-        "totalRuns": 292,
+        "totalRuns": 295,
         "last7Runs": 21,
         "last7Pass": 0,
         "last7PassPct": 0,
         "failingFlows": 4,
         "lastRun": {
-          "date": "2026-12-14",
+          "date": "2026-12-15",
           "result": "FAILED",
           "plan": "test-plans/invoice-process/bas.md"
         }
@@ -195,13 +218,13 @@
       "health": "failing",
       "summary": {
         "totalPlans": 15,
-        "totalRuns": 261,
-        "last7Runs": 36,
-        "last7Pass": 16,
-        "last7PassPct": 44,
+        "totalRuns": 262,
+        "last7Runs": 33,
+        "last7Pass": 15,
+        "last7PassPct": 45,
         "failingFlows": 4,
         "lastRun": {
-          "date": "2026-12-14",
+          "date": "2026-12-15",
           "result": "FAILED",
           "plan": "test-plans/administrative-functions/admin-functions-crud.md"
         }
@@ -218,13 +241,13 @@
       "health": "failing",
       "summary": {
         "totalPlans": 2,
-        "totalRuns": 266,
+        "totalRuns": 268,
         "last7Runs": 14,
         "last7Pass": 0,
         "last7PassPct": 0,
         "failingFlows": 2,
         "lastRun": {
-          "date": "2026-12-14",
+          "date": "2026-12-15",
           "result": "FAILED",
           "plan": "test-plans/contracting/contracting-lifecycle.md"
         }
@@ -255,29 +278,6 @@
       "href": "projects/land-bank/index.html"
     },
     {
-      "name": "HCM",
-      "displayName": "HCM Admin Portal",
-      "appUrl": "https://pd-hcm-adminportal-qa.shesha.app/",
-      "environment": "QA",
-      "sourceRepo": "https://dev.azure.com/boxfusion/pd-Hcm",
-      "description": "Hybrid Markdown + Playwright test reports for the HCM Admin Portal.",
-      "health": "healthy",
-      "summary": {
-        "totalPlans": 24,
-        "totalRuns": 1903,
-        "last7Runs": 133,
-        "last7Pass": 132,
-        "last7PassPct": 99,
-        "failingFlows": 0,
-        "lastRun": {
-          "date": "2026-12-14",
-          "result": "PASSED",
-          "plan": "test-plans/eLeave/acknowledge-leave-approved-without-pay.md"
-        }
-      },
-      "href": "projects/HCM/index.html"
-    },
-    {
       "name": "PD-Dispatch",
       "displayName": "PD-Dispatch",
       "appUrl": "https://pd-dispatcher-v2-adminportal-qa.shesha.app/login",
@@ -304,8 +304,8 @@
   "totals": {
     "totalProjects": 13,
     "totalPlans": 266,
-    "totalRuns": 8769,
-    "last7Runs": 610,
-    "failingFlows": 87
+    "totalRuns": 8852,
+    "last7Runs": 607,
+    "failingFlows": 106
   }
 }
