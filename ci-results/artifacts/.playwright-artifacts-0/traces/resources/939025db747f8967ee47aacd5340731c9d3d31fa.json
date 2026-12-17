@@ -1,0 +1,16 @@
+{
+  "result": {
+    "totalCount": 1,
+    "items": [
+      {
+        "id": "949b95e3-980b-4539-881b-36d409507085",
+        "name": "Barkley West EMS Station"
+      }
+    ]
+  },
+  "targetUrl": null,
+  "success": true,
+  "error": null,
+  "unAuthorizedRequest": false,
+  "__abp": true
+}

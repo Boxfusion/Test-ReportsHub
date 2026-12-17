@@ -1,12 +1,12 @@
 {
   "totalPlans": 15,
-  "totalRuns": 262,
-  "last7Runs": 33,
-  "last7Pass": 15,
-  "last7PassPct": 45,
+  "totalRuns": 263,
+  "last7Runs": 17,
+  "last7Pass": 6,
+  "last7PassPct": 35,
   "failingFlows": 4,
   "lastRun": {
-    "date": "2026-12-15",
+    "date": "2026-12-17",
     "result": "FAILED",
     "plan": "test-plans/administrative-functions/admin-functions-crud.md"
   }
