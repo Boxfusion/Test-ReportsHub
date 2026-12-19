@@ -28,7 +28,7 @@
   "kpis": {
     "totalPlans": 3,
     "totalRuns": 301,
-    "last7Runs": 18,
+    "last7Runs": 15,
     "last7Pass": 0,
     "last7PassPct": 0,
     "failingFlows": 4,
@@ -2602,7 +2602,12 @@
           "spec": "test-plans/invoice-process/bas.spec.ts",
           "specHref": "test-plans/invoice-process/bas.spec.ts",
           "canRun": true,
-          "badges": [],
+          "badges": [
+            {
+              "kind": "updated",
+              "text": "UPDATED · plan edited after last run"
+            }
+          ],
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
@@ -2695,7 +2700,12 @@
           "spec": "test-plans/invoice-process/dbe-logis.spec.ts",
           "specHref": "test-plans/invoice-process/dbe-logis.spec.ts",
           "canRun": true,
-          "badges": [],
+          "badges": [
+            {
+              "kind": "updated",
+              "text": "UPDATED · plan edited after last run"
+            }
+          ],
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
@@ -2788,7 +2798,12 @@
           "spec": "test-plans/invoice-process/logis.spec.ts",
           "specHref": "test-plans/invoice-process/logis.spec.ts",
           "canRun": true,
-          "badges": [],
+          "badges": [
+            {
+              "kind": "updated",
+              "text": "UPDATED · plan edited after last run"
+            }
+          ],
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
@@ -6079,5 +6094,5 @@
       ]
     }
   ],
-  "generated": "2026-12-18T02:24:02.602Z"
+  "generated": "2026-12-19T01:32:12.517Z"
 }

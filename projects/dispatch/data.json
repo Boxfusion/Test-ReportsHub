@@ -23,8 +23,8 @@
   "kpis": {
     "totalPlans": 15,
     "totalRuns": 265,
-    "last7Runs": 14,
-    "last7Pass": 5,
+    "last7Runs": 11,
+    "last7Pass": 4,
     "last7PassPct": 36,
     "failingFlows": 4,
     "passingFlows": 18,
@@ -2597,7 +2597,12 @@
           "spec": "test-plans/administrative-functions/admin-functions-crud.spec.ts",
           "specHref": "test-plans/administrative-functions/admin-functions-crud.spec.ts",
           "canRun": true,
-          "badges": [],
+          "badges": [
+            {
+              "kind": "updated",
+              "text": "UPDATED · spec edited after last run"
+            }
+          ],
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
@@ -2695,7 +2700,12 @@
           "spec": "test-plans/administrative-functions/agents.spec.ts",
           "specHref": "test-plans/administrative-functions/agents.spec.ts",
           "canRun": true,
-          "badges": [],
+          "badges": [
+            {
+              "kind": "updated",
+              "text": "UPDATED · plan edited after last run"
+            }
+          ],
           "rowStatus": "passing",
           "status": "PASSED",
           "last": {
@@ -3395,7 +3405,7 @@
           "badges": [
             {
               "kind": "updated",
-              "text": "UPDATED · plan edited after last run"
+              "text": "UPDATED · spec edited after last run"
             }
           ],
           "rowStatus": "passing",
@@ -3516,7 +3526,7 @@
           "badges": [
             {
               "kind": "updated",
-              "text": "UPDATED · spec edited after last run"
+              "text": "UPDATED · plan edited after last run"
             }
           ],
           "rowStatus": "passing",
@@ -6374,5 +6384,5 @@
       ]
     }
   ],
-  "generated": "2026-12-18T02:24:02.818Z"
+  "generated": "2026-12-19T01:32:12.707Z"
 }

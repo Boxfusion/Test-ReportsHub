@@ -1,0 +1,142 @@
+{
+  "result": {
+    "totalCount": 112,
+    "items": [
+      {
+        "id": "96b1377e-a534-4cb1-9470-f85ca7fc3a92",
+        "refNumber": " REF2026-1365",
+        "initiator": "Maanda-awe Mamathuntsha",
+        "processName": "Tender Process",
+        "subject": "Tender  REF2026-1365 - ECDEDEA Automated Tender run-mxreur6k - 90/10",
+        "actionText": "Consolidate Responses",
+        "receivedOn": "2026-12-17T12:24:16.2",
+        "overdueDate": null,
+        "workflowInstanceId": "c9335be3-0ff5-4a32-89f5-78bbbd988299",
+        "statusFinalText": "Advertised",
+        "periodInPossession": "1 day(s) ago"
+      },
+      {
+        "id": "2fbf5f17-df54-4270-99c5-00496558a8da",
+        "refNumber": " REF2026-1167",
+        "initiator": "Maanda-awe Mamathuntsha",
+        "processName": "Tender Process",
+        "subject": "Tender  REF2026-1167 - ECDEDEA Automated Tender run-mxhillse - 90/10",
+        "actionText": "Calculate Specific Goal Points",
+        "receivedOn": "2026-12-10T14:13:03.157",
+        "overdueDate": null,
+        "workflowInstanceId": "1e3759db-f43a-4aed-9c5b-1db8efc6e702",
+        "statusFinalText": "Evaluation In Progress",
+        "periodInPossession": "8 day(s) ago"
+      },
+      {
+        "id": "1deb46f6-7fe9-4a43-94d4-7d019622918d",
+        "refNumber": " REF2026-1162",
+        "initiator": "Maanda-awe Mamathuntsha",
+        "processName": "Tender Process",
+        "subject": "Tender  REF2026-1162 - ECDEDEA Automated Tender run-mxhig2sr - 90/10",
+        "actionText": "Calculate Specific Goal Points",
+        "receivedOn": "2026-12-10T14:08:42.707",
+        "overdueDate": null,
+        "workflowInstanceId": "b3843695-c658-4272-9a1c-6a4411162e5a",
+        "statusFinalText": "Evaluation In Progress",
+        "periodInPossession": "8 day(s) ago"
+      },
+      {
+        "id": "c6729460-6c4d-4432-ac58-31ee8df896a3",
+        "refNumber": " REF2026-0994",
+        "initiator": "Maanda-awe Mamathuntsha",
+        "processName": "Tender Process",
+        "subject": "Tender  REF2026-0994 - ECDEDEA Automated Tender run-mxh7vir2 - 90/10",
+        "actionText": "Consolidate Responses",
+        "receivedOn": "2026-12-10T09:13:55.793",
+        "overdueDate": null,
+        "workflowInstanceId": "8261191d-99c4-4046-81df-c22e73c17626",
+        "statusFinalText": "Advertised",
+        "periodInPossession": "8 day(s) ago"
+      },
+      {
+        "id": "5837ed2e-239c-4051-8175-6fa88b5c1282",
+        "refNumber": " REF2026-0933",
+        "initiator": "Maanda-awe Mamathuntsha",
+        "processName": "Tender Process",
+        "subject": "Tender  REF2026-0933 - ECDEDEA Automated Tender run-mxee2cam - 90/10",
+        "actionText": "Capture Order Details",
+        "receivedOn": "2026-12-09T12:15:48.817",
+        "overdueDate": null,
+        "workflowInstanceId": "addc6b4b-29b7-4de4-be2c-dc0672f04fe1",
+        "statusFinalText": "Awarded",
+        "periodInPossession": "9 day(s) ago"
+      },
+      {
+        "id": "faac6198-1b30-4256-8830-233afe5e5cad",
+        "refNumber": " REF2026-0912",
+        "initiator": "Maanda-awe Mamathuntsha",
+        "processName": "Tender Process",
+        "subject": "Tender  REF2026-0912 - ECDEDEA Automated Tender run-mxeddx7f - 90/10",
+        "actionText": "Capture Order Details",
+        "receivedOn": "2026-12-09T03:29:08.237",
+        "overdueDate": null,
+        "workflowInstanceId": "1228b250-4026-405f-b6dd-b0c286916974",
+        "statusFinalText": "Awarded",
+        "periodInPossession": "10 day(s) ago"
+      },
+      {
+        "id": "4bb051b4-360f-4fcb-a888-7beccfd8d337",
+        "refNumber": " REF2026-0924",
+        "initiator": "Maanda-awe Mamathuntsha",
+        "processName": "Tender Process",
+        "subject": "Tender  REF2026-0924 - ECDEDEA Automated Tender run-mxeds3nu - 90/10",
+        "actionText": "Capture Order Details",
+        "receivedOn": "2026-12-08T12:30:59.977",
+        "overdueDate": null,
+        "workflowInstanceId": "5550c4eb-a3f2-468a-ade8-7b3d95bbaa62",
+        "statusFinalText": "Awarded",
+        "periodInPossession": "10 day(s) ago"
+      },
+      {
+        "id": "7200e0d3-ea4b-45a3-9b0b-cf37892a90ac",
+        "refNumber": " REF2026-0861",
+        "initiator": "Maanda-awe Mamathuntsha",
+        "processName": "Tender Process",
+        "subject": "Tender  REF2026-0861 - ECDEDEA Automated Tender run-mxecd36u - 90/10",
+        "actionText": "Consolidate Responses",
+        "receivedOn": "2026-12-08T12:15:19.523",
+        "overdueDate": null,
+        "workflowInstanceId": "308b6a89-a48e-4b8f-8ddd-d5bdab6f8757",
+        "statusFinalText": "Advertised",
+        "periodInPossession": "10 day(s) ago"
+      },
+      {
+        "id": "04d975f1-7262-4869-9cd9-97bb71559b53",
+        "refNumber": " REF2026-0900",
+        "initiator": "Maanda-awe Mamathuntsha",
+        "processName": "Tender Process",
+        "subject": "Tender  REF2026-0900 - ECDEDEA Automated Tender run-mxed1pem - 90/10",
+        "actionText": "Verify Compliance",
+        "receivedOn": "2026-12-08T09:31:38.993",
+        "overdueDate": null,
+        "workflowInstanceId": "f56ad7c8-30e1-4952-aea9-6ec8842bd042",
+        "statusFinalText": "Evaluation In Progress",
+        "periodInPossession": "10 day(s) ago"
+      },
+      {
+        "id": "e9f64ae6-77aa-45bb-9ed4-3b767275754f",
+        "refNumber": " REF2026-0880",
+        "initiator": "Maanda-awe Mamathuntsha",
+        "processName": "Tender Process",
+        "subject": "Tender  REF2026-0880 - ECDEDEA Automated Tender run-mxecnoeu - 90/10",
+        "actionText": "Consolidate Responses",
+        "receivedOn": "2026-12-08T09:01:27.41",
+        "overdueDate": null,
+        "workflowInstanceId": "678e6c3b-a520-4c1d-ab03-443490daaa6d",
+        "statusFinalText": "Advertised",
+        "periodInPossession": "10 day(s) ago"
+      }
+    ]
+  },
+  "targetUrl": null,
+  "success": true,
+  "error": null,
+  "unAuthorizedRequest": false,
+  "__abp": true
+}
