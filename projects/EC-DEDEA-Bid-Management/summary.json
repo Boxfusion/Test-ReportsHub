@@ -1,12 +1,12 @@
 {
   "totalPlans": 1,
-  "totalRuns": 106,
+  "totalRuns": 107,
   "last7Runs": 5,
   "last7Pass": 0,
   "last7PassPct": 0,
   "failingFlows": 1,
   "lastRun": {
-    "date": "2026-12-18",
+    "date": "2026-12-20",
     "result": "FAILED",
     "plan": "test-plans/tender-process/ecdedea-tender-process.md"
   }
