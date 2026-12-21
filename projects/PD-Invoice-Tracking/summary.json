@@ -1,12 +1,12 @@
 {
   "totalPlans": 3,
-  "totalRuns": 304,
+  "totalRuns": 307,
   "last7Runs": 15,
   "last7Pass": 0,
   "last7PassPct": 0,
   "failingFlows": 4,
   "lastRun": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "result": "FAILED",
     "plan": "test-plans/invoice-process/bas.md"
   }
