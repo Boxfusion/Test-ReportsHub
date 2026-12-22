@@ -1,0 +1,11 @@
+# Report: verify-withdraw-button
+
+**Date:** 2026-12-22T00:25Z
+**Plan:** test-plans/Memo/verify-withdraw-button.md
+**Spec:** projects/Approvals/test-plans/Memo/verify-withdraw-button.spec.ts
+**Execution Mode:** ci-nightly
+**Result:** FAILED
+**Duration:** 0.8s
+**Run:** https://github.com/Boxfusion/Test-ReportsHub/actions/runs/50934572328
+
+_Triggered by the nightly schedule._

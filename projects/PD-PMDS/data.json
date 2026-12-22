@@ -22,7 +22,7 @@
   "workflowUrl": "https://github.com/Boxfusion/Test-ReportsHub/actions/workflows/run-test.yml",
   "kpis": {
     "totalPlans": 2,
-    "totalRuns": 276,
+    "totalRuns": 278,
     "last7Runs": 10,
     "last7Pass": 0,
     "last7PassPct": 0,
@@ -2550,9 +2550,9 @@
       },
       {
         "iso": "2026-12-22",
-        "runs": 0,
+        "runs": 2,
         "passed": 0,
-        "failed": 0,
+        "failed": 2,
         "partial": 0
       },
       {
@@ -2601,14 +2601,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2026-12-21",
+            "date": "2026-12-22",
             "result": "FAILED",
-            "duration": "68.4s",
+            "duration": "70.1s",
             "variant": null,
-            "reportHref": "test-reports/2026-12-21/contracting-lifecycle.md"
+            "reportHref": "test-reports/2026-12-22/contracting-lifecycle.md"
           },
-          "runCount": 104,
+          "runCount": 105,
           "history": [
+            {
+              "date": "2026-12-22",
+              "result": "FAILED",
+              "duration": "70.1s",
+              "variant": null
+            },
             {
               "date": "2026-12-21",
               "result": "FAILED",
@@ -2674,12 +2680,6 @@
               "result": "FAILED",
               "duration": "36.5s",
               "variant": null
-            },
-            {
-              "date": "2026-12-08",
-              "result": "FAILED",
-              "duration": "36.8s",
-              "variant": null
             }
           ],
           "bugs": []
@@ -2694,14 +2694,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2026-12-21",
+            "date": "2026-12-22",
             "result": "FAILED",
-            "duration": "68.5s",
+            "duration": "69.5s",
             "variant": null,
-            "reportHref": "test-reports/2026-12-21/sl1-12-contracting-scenarios.md"
+            "reportHref": "test-reports/2026-12-22/sl1-12-contracting-scenarios.md"
           },
-          "runCount": 105,
+          "runCount": 106,
           "history": [
+            {
+              "date": "2026-12-22",
+              "result": "FAILED",
+              "duration": "69.5s",
+              "variant": null
+            },
             {
               "date": "2026-12-21",
               "result": "FAILED",
@@ -2767,12 +2773,6 @@
               "result": "FAILED",
               "duration": "36.4s",
               "variant": null
-            },
-            {
-              "date": "2026-12-08",
-              "result": "FAILED",
-              "duration": "35.7s",
-              "variant": null
             }
           ],
           "bugs": []
@@ -2781,6 +2781,29 @@
     }
   ],
   "timeline": [
+    {
+      "date": "2026-12-22",
+      "runs": [
+        {
+          "plan": "test-plans/contracting/contracting-lifecycle.md",
+          "planDisplay": "contracting/contracting-lifecycle.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "70.1s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2026-12-22/contracting-lifecycle.md"
+        },
+        {
+          "plan": "test-plans/contracting/sl1-12-contracting-scenarios.md",
+          "planDisplay": "contracting/sl1-12-contracting-scenarios.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "69.5s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2026-12-22/sl1-12-contracting-scenarios.md"
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "runs": [
@@ -5836,5 +5859,5 @@
       ]
     }
   ],
-  "generated": "2026-12-21T02:30:08.930Z"
+  "generated": "2026-12-22T02:24:30.595Z"
 }
