@@ -1,0 +1,42 @@
+{
+  "result": {
+    "totalCount": 5,
+    "items": [
+      {
+        "id": "5725944d-aba7-483a-9d45-102414259b6f",
+        "priority": 2,
+        "name": "Burn – circumferential",
+        "resolutionSla": 61.0
+      },
+      {
+        "id": "972a9aa6-be4d-4c4a-b1b4-3be24e9735e1",
+        "priority": 2,
+        "name": "Burn - chemical",
+        "resolutionSla": 61.0
+      },
+      {
+        "id": "18e7ae97-f03e-415a-bb6a-6c93cf3efc21",
+        "priority": 2,
+        "name": "Burn - other",
+        "resolutionSla": 61.0
+      },
+      {
+        "id": "25c4bf47-7c1e-4dc5-9f19-925f3dc2d118",
+        "priority": 1,
+        "name": "Burn – facial /inhalation",
+        "resolutionSla": 30.0
+      },
+      {
+        "id": "dcb467bd-e601-498e-8239-dd73a73712f9",
+        "priority": 2,
+        "name": "Burn – electrical",
+        "resolutionSla": 61.0
+      }
+    ]
+  },
+  "targetUrl": null,
+  "success": true,
+  "error": null,
+  "unAuthorizedRequest": false,
+  "__abp": true
+}

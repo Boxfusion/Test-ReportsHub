@@ -1,0 +1,72 @@
+{
+  "result": {
+    "totalCount": 72,
+    "items": [
+      {
+        "id": "982e3f8e-0b40-43ee-9244-015b481d6a53",
+        "priority": 2,
+        "name": "Broken Leg 1795832102685",
+        "resolutionSla": 45.0
+      },
+      {
+        "id": "e118ef2b-882c-40ef-be24-0195876bae9f",
+        "priority": 2,
+        "name": "Broken Leg 1796437364032",
+        "resolutionSla": 45.0
+      },
+      {
+        "id": "0763800a-1fcf-45ca-8502-0386d7ed3883",
+        "priority": 3,
+        "name": "Pregnancy & trauma",
+        "resolutionSla": 30.0
+      },
+      {
+        "id": "98a0dae9-9c00-43d2-9ca3-0432df56ac38",
+        "priority": 2,
+        "name": "Twisted Ankle",
+        "resolutionSla": 61.0
+      },
+      {
+        "id": "0ff74f2e-aa31-40ae-b237-05f1cf3151ff",
+        "priority": 2,
+        "name": "Diabetic – glucose over 11 and ketonuria",
+        "resolutionSla": 61.0
+      },
+      {
+        "id": "3e0229b5-06a9-40d0-9fb6-0732025c9912",
+        "priority": 2,
+        "name": "Broken Leg 1796956144170",
+        "resolutionSla": 45.0
+      },
+      {
+        "id": "2b429a09-8123-43d8-9893-0ae828a97e66",
+        "priority": 2,
+        "name": "Broken Leg 1796523791120",
+        "resolutionSla": 45.0
+      },
+      {
+        "id": "ae555e9a-1662-4494-89e4-0b9f6addbf72",
+        "priority": 2,
+        "name": "Broken Leg 1783128408399",
+        "resolutionSla": 45.0
+      },
+      {
+        "id": "5725944d-aba7-483a-9d45-102414259b6f",
+        "priority": 2,
+        "name": "Burn – circumferential",
+        "resolutionSla": 61.0
+      },
+      {
+        "id": "194e64de-57ff-41e3-9761-19f6f6a468c4",
+        "priority": 2,
+        "name": "Broken Leg 1798165258101",
+        "resolutionSla": 45.0
+      }
+    ]
+  },
+  "targetUrl": null,
+  "success": true,
+  "error": null,
+  "unAuthorizedRequest": false,
+  "__abp": true
+}
