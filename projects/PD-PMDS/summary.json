@@ -1,12 +1,12 @@
 {
   "totalPlans": 2,
-  "totalRuns": 288,
+  "totalRuns": 290,
   "last7Runs": 14,
   "last7Pass": 0,
   "last7PassPct": 0,
   "failingFlows": 2,
   "lastRun": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "result": "FAILED",
     "plan": "test-plans/contracting/contracting-lifecycle.md"
   }
