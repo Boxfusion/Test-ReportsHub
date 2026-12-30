@@ -1,12 +1,12 @@
 {
   "totalPlans": 1,
-  "totalRuns": 120,
+  "totalRuns": 121,
   "last7Runs": 7,
   "last7Pass": 0,
   "last7PassPct": 0,
   "failingFlows": 1,
   "lastRun": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "result": "FAILED",
     "plan": "test-plans/tender-process/bid-supply-chain-management.md"
   }
