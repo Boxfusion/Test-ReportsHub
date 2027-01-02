@@ -32,7 +32,7 @@
   "workflowUrl": "https://github.com/Boxfusion/Test-ReportsHub/actions/workflows/run-test.yml",
   "kpis": {
     "totalPlans": 24,
-    "totalRuns": 2207,
+    "totalRuns": 2226,
     "last7Runs": 133,
     "last7Pass": 0,
     "last7PassPct": 0,
@@ -2588,9 +2588,9 @@
       },
       {
         "iso": "2027-01-02",
-        "runs": 0,
+        "runs": 19,
         "passed": 0,
-        "failed": 0,
+        "failed": 19,
         "partial": 0
       }
     ]
@@ -2611,14 +2611,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2027-01-01",
+            "date": "2027-01-02",
             "result": "FAILED",
-            "duration": "18.3s",
+            "duration": "18.8s",
             "variant": null,
-            "reportHref": "test-reports/2027-01-01/acknowledge-leave-approved-without-pay.md"
+            "reportHref": "test-reports/2027-01-02/acknowledge-leave-approved-without-pay.md"
           },
-          "runCount": 118,
+          "runCount": 119,
           "history": [
+            {
+              "date": "2027-01-02",
+              "result": "FAILED",
+              "duration": "18.8s",
+              "variant": null
+            },
             {
               "date": "2027-01-01",
               "result": "FAILED",
@@ -2684,12 +2690,6 @@
               "result": "FAILED",
               "duration": "19.7s",
               "variant": null
-            },
-            {
-              "date": "2026-12-21",
-              "result": "FAILED",
-              "duration": "40.7s",
-              "variant": null
             }
           ],
           "bugs": []
@@ -2704,14 +2704,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2027-01-01",
+            "date": "2027-01-02",
             "result": "FAILED",
-            "duration": "15s",
+            "duration": "15.3s",
             "variant": null,
-            "reportHref": "test-reports/2027-01-01/add-personal-credit-dialog.md"
+            "reportHref": "test-reports/2027-01-02/add-personal-credit-dialog.md"
           },
-          "runCount": 116,
+          "runCount": 117,
           "history": [
+            {
+              "date": "2027-01-02",
+              "result": "FAILED",
+              "duration": "15.3s",
+              "variant": null
+            },
             {
               "date": "2027-01-01",
               "result": "FAILED",
@@ -2777,12 +2783,6 @@
               "result": "FAILED",
               "duration": "17.3s",
               "variant": null
-            },
-            {
-              "date": "2026-12-21",
-              "result": "FAILED",
-              "duration": "15.5s",
-              "variant": null
             }
           ],
           "bugs": []
@@ -2797,14 +2797,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2027-01-01",
+            "date": "2027-01-02",
             "result": "FAILED",
-            "duration": "16s",
+            "duration": "15.3s",
             "variant": null,
-            "reportHref": "test-reports/2027-01-01/add-public-holiday-dialog.md"
+            "reportHref": "test-reports/2027-01-02/add-public-holiday-dialog.md"
           },
-          "runCount": 115,
+          "runCount": 116,
           "history": [
+            {
+              "date": "2027-01-02",
+              "result": "FAILED",
+              "duration": "15.3s",
+              "variant": null
+            },
             {
               "date": "2027-01-01",
               "result": "FAILED",
@@ -2870,12 +2876,6 @@
               "result": "FAILED",
               "duration": "17.6s",
               "variant": null
-            },
-            {
-              "date": "2026-12-21",
-              "result": "FAILED",
-              "duration": "15.8s",
-              "variant": null
             }
           ],
           "bugs": []
@@ -2890,14 +2890,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2027-01-01",
+            "date": "2027-01-02",
             "result": "FAILED",
-            "duration": "15.7s",
+            "duration": "15.8s",
             "variant": null,
-            "reportHref": "test-reports/2027-01-01/approve-leave-cancellation.md"
+            "reportHref": "test-reports/2027-01-02/approve-leave-cancellation.md"
           },
-          "runCount": 115,
+          "runCount": 116,
           "history": [
+            {
+              "date": "2027-01-02",
+              "result": "FAILED",
+              "duration": "15.8s",
+              "variant": null
+            },
             {
               "date": "2027-01-01",
               "result": "FAILED",
@@ -2963,12 +2969,6 @@
               "result": "FAILED",
               "duration": "16.9s",
               "variant": null
-            },
-            {
-              "date": "2026-12-21",
-              "result": "FAILED",
-              "duration": "15.5s",
-              "variant": null
             }
           ],
           "bugs": []
@@ -2983,14 +2983,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2027-01-01",
+            "date": "2027-01-02",
             "result": "FAILED",
-            "duration": "15.4s",
+            "duration": "15.3s",
             "variant": null,
-            "reportHref": "test-reports/2027-01-01/approve-without-pay-dialog.md"
+            "reportHref": "test-reports/2027-01-02/approve-without-pay-dialog.md"
           },
-          "runCount": 115,
+          "runCount": 116,
           "history": [
+            {
+              "date": "2027-01-02",
+              "result": "FAILED",
+              "duration": "15.3s",
+              "variant": null
+            },
             {
               "date": "2027-01-01",
               "result": "FAILED",
@@ -3056,12 +3062,6 @@
               "result": "FAILED",
               "duration": "16.8s",
               "variant": null
-            },
-            {
-              "date": "2026-12-21",
-              "result": "FAILED",
-              "duration": "15.4s",
-              "variant": null
             }
           ],
           "bugs": []
@@ -3076,14 +3076,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2027-01-01",
+            "date": "2027-01-02",
             "result": "FAILED",
-            "duration": "15.8s",
+            "duration": "15s",
             "variant": null,
-            "reportHref": "test-reports/2027-01-01/edit-leave-credits-dialog.md"
+            "reportHref": "test-reports/2027-01-02/edit-leave-credits-dialog.md"
           },
-          "runCount": 115,
+          "runCount": 116,
           "history": [
+            {
+              "date": "2027-01-02",
+              "result": "FAILED",
+              "duration": "15s",
+              "variant": null
+            },
             {
               "date": "2027-01-01",
               "result": "FAILED",
@@ -3149,12 +3155,6 @@
               "result": "FAILED",
               "duration": "17.2s",
               "variant": null
-            },
-            {
-              "date": "2026-12-21",
-              "result": "FAILED",
-              "duration": "16.2s",
-              "variant": null
             }
           ],
           "bugs": []
@@ -3169,14 +3169,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2027-01-01",
+            "date": "2027-01-02",
             "result": "FAILED",
-            "duration": "15.8s",
+            "duration": "14.6s",
             "variant": null,
-            "reportHref": "test-reports/2027-01-01/holiday-calendar-details.md"
+            "reportHref": "test-reports/2027-01-02/holiday-calendar-details.md"
           },
-          "runCount": 115,
+          "runCount": 116,
           "history": [
+            {
+              "date": "2027-01-02",
+              "result": "FAILED",
+              "duration": "14.6s",
+              "variant": null
+            },
             {
               "date": "2027-01-01",
               "result": "FAILED",
@@ -3242,12 +3248,6 @@
               "result": "FAILED",
               "duration": "16.9s",
               "variant": null
-            },
-            {
-              "date": "2026-12-21",
-              "result": "FAILED",
-              "duration": "16s",
-              "variant": null
             }
           ],
           "bugs": []
@@ -3262,14 +3262,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2027-01-01",
+            "date": "2027-01-02",
             "result": "FAILED",
-            "duration": "15.2s",
+            "duration": "15.3s",
             "variant": null,
-            "reportHref": "test-reports/2027-01-01/leave-application-dashboard.md"
+            "reportHref": "test-reports/2027-01-02/leave-application-dashboard.md"
           },
-          "runCount": 115,
+          "runCount": 116,
           "history": [
+            {
+              "date": "2027-01-02",
+              "result": "FAILED",
+              "duration": "15.3s",
+              "variant": null
+            },
             {
               "date": "2027-01-01",
               "result": "FAILED",
@@ -3335,12 +3341,6 @@
               "result": "FAILED",
               "duration": "17.1s",
               "variant": null
-            },
-            {
-              "date": "2026-12-21",
-              "result": "FAILED",
-              "duration": "15.6s",
-              "variant": null
             }
           ],
           "bugs": []
@@ -3355,14 +3355,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2027-01-01",
+            "date": "2027-01-02",
             "result": "FAILED",
-            "duration": "15s",
+            "duration": "15.3s",
             "variant": null,
-            "reportHref": "test-reports/2027-01-01/leave-balances-administration.md"
+            "reportHref": "test-reports/2027-01-02/leave-balances-administration.md"
           },
-          "runCount": 115,
+          "runCount": 116,
           "history": [
+            {
+              "date": "2027-01-02",
+              "result": "FAILED",
+              "duration": "15.3s",
+              "variant": null
+            },
             {
               "date": "2027-01-01",
               "result": "FAILED",
@@ -3428,12 +3434,6 @@
               "result": "FAILED",
               "duration": "17.2s",
               "variant": null
-            },
-            {
-              "date": "2026-12-21",
-              "result": "FAILED",
-              "duration": "15.7s",
-              "variant": null
             }
           ],
           "bugs": []
@@ -3448,14 +3448,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2027-01-01",
+            "date": "2027-01-02",
             "result": "FAILED",
-            "duration": "15.5s",
+            "duration": "16s",
             "variant": null,
-            "reportHref": "test-reports/2027-01-01/leave-balances-details.md"
+            "reportHref": "test-reports/2027-01-02/leave-balances-details.md"
           },
-          "runCount": 115,
+          "runCount": 116,
           "history": [
+            {
+              "date": "2027-01-02",
+              "result": "FAILED",
+              "duration": "16s",
+              "variant": null
+            },
             {
               "date": "2027-01-01",
               "result": "FAILED",
@@ -3521,12 +3527,6 @@
               "result": "FAILED",
               "duration": "17.2s",
               "variant": null
-            },
-            {
-              "date": "2026-12-21",
-              "result": "FAILED",
-              "duration": "15.4s",
-              "variant": null
             }
           ],
           "bugs": []
@@ -3541,14 +3541,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2027-01-01",
+            "date": "2027-01-02",
             "result": "FAILED",
-            "duration": "15.5s",
+            "duration": "15s",
             "variant": null,
-            "reportHref": "test-reports/2027-01-01/leave-credits-audit-trail.md"
+            "reportHref": "test-reports/2027-01-02/leave-credits-audit-trail.md"
           },
-          "runCount": 115,
+          "runCount": 116,
           "history": [
+            {
+              "date": "2027-01-02",
+              "result": "FAILED",
+              "duration": "15s",
+              "variant": null
+            },
             {
               "date": "2027-01-01",
               "result": "FAILED",
@@ -3614,12 +3620,6 @@
               "result": "FAILED",
               "duration": "17.5s",
               "variant": null
-            },
-            {
-              "date": "2026-12-21",
-              "result": "FAILED",
-              "duration": "15.6s",
-              "variant": null
             }
           ],
           "bugs": []
@@ -3634,14 +3634,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2027-01-01",
+            "date": "2027-01-02",
             "result": "FAILED",
-            "duration": "15.6s",
+            "duration": "15.1s",
             "variant": null,
-            "reportHref": "test-reports/2027-01-01/not-approve-leave-application.md"
+            "reportHref": "test-reports/2027-01-02/not-approve-leave-application.md"
           },
-          "runCount": 115,
+          "runCount": 116,
           "history": [
+            {
+              "date": "2027-01-02",
+              "result": "FAILED",
+              "duration": "15.1s",
+              "variant": null
+            },
             {
               "date": "2027-01-01",
               "result": "FAILED",
@@ -3707,12 +3713,6 @@
               "result": "FAILED",
               "duration": "17.3s",
               "variant": null
-            },
-            {
-              "date": "2026-12-21",
-              "result": "FAILED",
-              "duration": "15.4s",
-              "variant": null
             }
           ],
           "bugs": []
@@ -3727,14 +3727,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2027-01-01",
+            "date": "2027-01-02",
             "result": "FAILED",
-            "duration": "15.5s",
+            "duration": "15.4s",
             "variant": null,
-            "reportHref": "test-reports/2027-01-01/not-recommend-leave-application.md"
+            "reportHref": "test-reports/2027-01-02/not-recommend-leave-application.md"
           },
-          "runCount": 115,
+          "runCount": 116,
           "history": [
+            {
+              "date": "2027-01-02",
+              "result": "FAILED",
+              "duration": "15.4s",
+              "variant": null
+            },
             {
               "date": "2027-01-01",
               "result": "FAILED",
@@ -3800,12 +3806,6 @@
               "result": "FAILED",
               "duration": "17s",
               "variant": null
-            },
-            {
-              "date": "2026-12-21",
-              "result": "FAILED",
-              "duration": "15.6s",
-              "variant": null
             }
           ],
           "bugs": []
@@ -3820,14 +3820,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2027-01-01",
+            "date": "2027-01-02",
             "result": "FAILED",
-            "duration": "15s",
+            "duration": "15.2s",
             "variant": null,
-            "reportHref": "test-reports/2027-01-01/override-dialog.md"
+            "reportHref": "test-reports/2027-01-02/override-dialog.md"
           },
-          "runCount": 115,
+          "runCount": 116,
           "history": [
+            {
+              "date": "2027-01-02",
+              "result": "FAILED",
+              "duration": "15.2s",
+              "variant": null
+            },
             {
               "date": "2027-01-01",
               "result": "FAILED",
@@ -3893,12 +3899,6 @@
               "result": "FAILED",
               "duration": "17.1s",
               "variant": null
-            },
-            {
-              "date": "2026-12-21",
-              "result": "FAILED",
-              "duration": "15.8s",
-              "variant": null
             }
           ],
           "bugs": []
@@ -3913,14 +3913,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2027-01-01",
+            "date": "2027-01-02",
             "result": "FAILED",
-            "duration": "15s",
+            "duration": "15.7s",
             "variant": null,
-            "reportHref": "test-reports/2027-01-01/reassign-dialog.md"
+            "reportHref": "test-reports/2027-01-02/reassign-dialog.md"
           },
-          "runCount": 115,
+          "runCount": 116,
           "history": [
+            {
+              "date": "2027-01-02",
+              "result": "FAILED",
+              "duration": "15.7s",
+              "variant": null
+            },
             {
               "date": "2027-01-01",
               "result": "FAILED",
@@ -3986,12 +3992,6 @@
               "result": "FAILED",
               "duration": "17.2s",
               "variant": null
-            },
-            {
-              "date": "2026-12-21",
-              "result": "FAILED",
-              "duration": "15.6s",
-              "variant": null
             }
           ],
           "bugs": []
@@ -4006,14 +4006,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2027-01-01",
+            "date": "2027-01-02",
             "result": "FAILED",
-            "duration": "15.6s",
+            "duration": "15.9s",
             "variant": null,
-            "reportHref": "test-reports/2027-01-01/refer-back-dialog.md"
+            "reportHref": "test-reports/2027-01-02/refer-back-dialog.md"
           },
-          "runCount": 115,
+          "runCount": 116,
           "history": [
+            {
+              "date": "2027-01-02",
+              "result": "FAILED",
+              "duration": "15.9s",
+              "variant": null
+            },
             {
               "date": "2027-01-01",
               "result": "FAILED",
@@ -4079,12 +4085,6 @@
               "result": "FAILED",
               "duration": "17.6s",
               "variant": null
-            },
-            {
-              "date": "2026-12-21",
-              "result": "FAILED",
-              "duration": "15.8s",
-              "variant": null
             }
           ],
           "bugs": []
@@ -4099,14 +4099,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2027-01-01",
+            "date": "2027-01-02",
             "result": "FAILED",
-            "duration": "16.1s",
+            "duration": "15.9s",
             "variant": null,
-            "reportHref": "test-reports/2027-01-01/send-back-dialog.md"
+            "reportHref": "test-reports/2027-01-02/send-back-dialog.md"
           },
-          "runCount": 115,
+          "runCount": 116,
           "history": [
+            {
+              "date": "2027-01-02",
+              "result": "FAILED",
+              "duration": "15.9s",
+              "variant": null
+            },
             {
               "date": "2027-01-01",
               "result": "FAILED",
@@ -4172,12 +4178,6 @@
               "result": "FAILED",
               "duration": "49.1s",
               "variant": null
-            },
-            {
-              "date": "2026-12-21",
-              "result": "FAILED",
-              "duration": "15.8s",
-              "variant": null
             }
           ],
           "bugs": []
@@ -4192,14 +4192,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2027-01-01",
+            "date": "2027-01-02",
             "result": "FAILED",
-            "duration": "15.2s",
+            "duration": "15s",
             "variant": null,
-            "reportHref": "test-reports/2027-01-01/verify-attachments.md"
+            "reportHref": "test-reports/2027-01-02/verify-attachments.md"
           },
-          "runCount": 115,
+          "runCount": 116,
           "history": [
+            {
+              "date": "2027-01-02",
+              "result": "FAILED",
+              "duration": "15s",
+              "variant": null
+            },
             {
               "date": "2027-01-01",
               "result": "FAILED",
@@ -4264,12 +4270,6 @@
               "date": "2026-12-22",
               "result": "FAILED",
               "duration": "17.3s",
-              "variant": null
-            },
-            {
-              "date": "2026-12-21",
-              "result": "FAILED",
-              "duration": "15.5s",
               "variant": null
             }
           ],
@@ -4407,14 +4407,20 @@
           "rowStatus": "failing",
           "status": "FAILED",
           "last": {
-            "date": "2027-01-01",
+            "date": "2027-01-02",
             "result": "FAILED",
-            "duration": "403.8s",
+            "duration": "369s",
             "variant": null,
-            "reportHref": "test-reports/2027-01-01/smoke-happy-path.md"
+            "reportHref": "test-reports/2027-01-02/smoke-happy-path.md"
           },
-          "runCount": 115,
+          "runCount": 116,
           "history": [
+            {
+              "date": "2027-01-02",
+              "result": "FAILED",
+              "duration": "369s",
+              "variant": null
+            },
             {
               "date": "2027-01-01",
               "result": "FAILED",
@@ -4480,12 +4486,6 @@
               "result": "FAILED",
               "duration": "384.9s",
               "variant": null
-            },
-            {
-              "date": "2026-12-21",
-              "result": "FAILED",
-              "duration": "370.9s",
-              "variant": null
             }
           ],
           "bugs": []
@@ -4494,6 +4494,182 @@
     }
   ],
   "timeline": [
+    {
+      "date": "2027-01-02",
+      "runs": [
+        {
+          "plan": "test-plans/eLeave/acknowledge-leave-approved-without-pay.md",
+          "planDisplay": "eLeave/acknowledge-leave-approved-without-pay.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "18.8s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2027-01-02/acknowledge-leave-approved-without-pay.md"
+        },
+        {
+          "plan": "test-plans/eLeave/add-personal-credit-dialog.md",
+          "planDisplay": "eLeave/add-personal-credit-dialog.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "15.3s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2027-01-02/add-personal-credit-dialog.md"
+        },
+        {
+          "plan": "test-plans/eLeave/add-public-holiday-dialog.md",
+          "planDisplay": "eLeave/add-public-holiday-dialog.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "15.3s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2027-01-02/add-public-holiday-dialog.md"
+        },
+        {
+          "plan": "test-plans/eLeave/approve-leave-cancellation.md",
+          "planDisplay": "eLeave/approve-leave-cancellation.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "15.8s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2027-01-02/approve-leave-cancellation.md"
+        },
+        {
+          "plan": "test-plans/eLeave/approve-without-pay-dialog.md",
+          "planDisplay": "eLeave/approve-without-pay-dialog.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "15.3s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2027-01-02/approve-without-pay-dialog.md"
+        },
+        {
+          "plan": "test-plans/eLeave/edit-leave-credits-dialog.md",
+          "planDisplay": "eLeave/edit-leave-credits-dialog.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "15s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2027-01-02/edit-leave-credits-dialog.md"
+        },
+        {
+          "plan": "test-plans/eLeave/holiday-calendar-details.md",
+          "planDisplay": "eLeave/holiday-calendar-details.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "14.6s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2027-01-02/holiday-calendar-details.md"
+        },
+        {
+          "plan": "test-plans/eLeave/leave-application-dashboard.md",
+          "planDisplay": "eLeave/leave-application-dashboard.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "15.3s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2027-01-02/leave-application-dashboard.md"
+        },
+        {
+          "plan": "test-plans/eLeave/leave-balances-administration.md",
+          "planDisplay": "eLeave/leave-balances-administration.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "15.3s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2027-01-02/leave-balances-administration.md"
+        },
+        {
+          "plan": "test-plans/eLeave/leave-balances-details.md",
+          "planDisplay": "eLeave/leave-balances-details.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "16s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2027-01-02/leave-balances-details.md"
+        },
+        {
+          "plan": "test-plans/eLeave/leave-credits-audit-trail.md",
+          "planDisplay": "eLeave/leave-credits-audit-trail.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "15s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2027-01-02/leave-credits-audit-trail.md"
+        },
+        {
+          "plan": "test-plans/eLeave/not-approve-leave-application.md",
+          "planDisplay": "eLeave/not-approve-leave-application.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "15.1s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2027-01-02/not-approve-leave-application.md"
+        },
+        {
+          "plan": "test-plans/eLeave/not-recommend-leave-application.md",
+          "planDisplay": "eLeave/not-recommend-leave-application.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "15.4s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2027-01-02/not-recommend-leave-application.md"
+        },
+        {
+          "plan": "test-plans/eLeave/override-dialog.md",
+          "planDisplay": "eLeave/override-dialog.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "15.2s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2027-01-02/override-dialog.md"
+        },
+        {
+          "plan": "test-plans/eLeave/reassign-dialog.md",
+          "planDisplay": "eLeave/reassign-dialog.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "15.7s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2027-01-02/reassign-dialog.md"
+        },
+        {
+          "plan": "test-plans/eLeave/refer-back-dialog.md",
+          "planDisplay": "eLeave/refer-back-dialog.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "15.9s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2027-01-02/refer-back-dialog.md"
+        },
+        {
+          "plan": "test-plans/eLeave/send-back-dialog.md",
+          "planDisplay": "eLeave/send-back-dialog.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "15.9s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2027-01-02/send-back-dialog.md"
+        },
+        {
+          "plan": "test-plans/performance-agreements/smoke-happy-path.md",
+          "planDisplay": "performance-agreements/smoke-happy-path.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "369s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2027-01-02/smoke-happy-path.md"
+        },
+        {
+          "plan": "test-plans/eLeave/verify-attachments.md",
+          "planDisplay": "eLeave/verify-attachments.md",
+          "variant": null,
+          "result": "FAILED",
+          "duration": "15s",
+          "mode": "ci-nightly",
+          "reportHref": "test-reports/2027-01-02/verify-attachments.md"
+        }
+      ]
+    },
     {
       "date": "2027-01-01",
       "runs": [
@@ -24973,5 +25149,5 @@
       ]
     }
   ],
-  "generated": "2027-01-01T02:27:32.826Z"
+  "generated": "2027-01-02T02:22:54.471Z"
 }
